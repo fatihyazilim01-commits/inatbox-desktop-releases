@@ -1,165 +1,164 @@
 <div align="center">
 
-<img src="assets/logo.png" alt="İnatTV Desktop Logo" width="128" height="128" />
+<img src="assets/logo.png" alt="PusulaStream Logo" width="136" height="136" />
 
-# İnatTV Desktop *(InatboxDesktop)*
+# PusulaStream
 
-**Windows 10 & 11 için Modern, Hızlı ve Otomatik Güncellemeli Masaüstü TV, Dizi & Film Oynatıcısı**
+**Windows 10 & 11 için Yeni Nesil Cam Arayüzlü, 4 Temalı ve Otomatik Güncellemeli Masaüstü Medya İstemcisi**
+
+<br />
 
 [![Son Sürüm](https://img.shields.io/github/v/release/fatihyazilim01-commits/inatbox-desktop-releases?label=Son%20S%C3%BCr%C3%BCm&color=e50914&style=for-the-badge)](https://github.com/fatihyazilim01-commits/inatbox-desktop-releases/releases/latest)
-[![Toplam İndirme](https://img.shields.io/github/downloads/fatihyazilim01-commits/inatbox-desktop-releases/total?label=%C4%B0ndirme&color=10b981&style=for-the-badge)](https://github.com/fatihyazilim01-commits/inatbox-desktop-releases/releases/latest)
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(32%20%26%2064--bit)-0078D4?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/fatihyazilim01-commits/inatbox-desktop-releases/releases/latest)
+[![Platform](https://img.shields.io/badge/Windows%2010%20%2F%2011-x64%20%26%20ia32-0078D4?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/fatihyazilim01-commits/inatbox-desktop-releases/releases/latest)
+[![SHA-256](https://img.shields.io/badge/SHA--256-Do%C4%9Frulamal%C4%B1-10b981?style=for-the-badge&logo=shield&logoColor=white)](https://github.com/fatihyazilim01-commits/inatbox-desktop-releases/releases/latest)
 [![Yayın Tarihi](https://img.shields.io/github/release-date/fatihyazilim01-commits/inatbox-desktop-releases?label=G%C3%BCncelleme&color=8b5cf6&style=for-the-badge)](https://github.com/fatihyazilim01-commits/inatbox-desktop-releases/releases/latest)
 
 <br />
 
-<h3>
-  <a href="https://github.com/fatihyazilim01-commits/inatbox-desktop-releases/releases/latest">
-    ⬇️ Windows Kurulum Paketini İndir (x86 & x64 Evrensel Setup)
+<p>
+  <a href="https://github.com/fatihyazilim01-commits/inatbox-desktop-releases/releases/download/v3.1.0/PusulaStream-Setup-3.1.0.exe">
+    <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%C4%B0ND%C4%B0R-PusulaStream--Setup--3.1.0.exe-e50914?style=for-the-badge" alt="PusulaStream v3.1.0 İndir" height="40" />
   </a>
-</h3>
+  &nbsp;
+  <a href="https://github.com/fatihyazilim01-commits/inatbox-desktop-releases/releases">
+    <img src="https://img.shields.io/badge/%F0%9F%93%9C%20T%C3%BCm%20S%C3%BCr%C3%BCmler-De%C4%9Fi%C5%9Fiklik%20Notlar%C4%B1-1e293b?style=for-the-badge" alt="Tüm Sürümler" height="40" />
+  </a>
+</p>
 
-<sub>Tek kurulum paketi hem 32-bit hem 64-bit Windows sistemlerle uyumludur • Kurulum sonrası masaüstü kısayolu otomatik oluşturulur.</sub>
+<sub>Evrensel Windows Kurulumu (32-bit + 64-bit tek paket) • Kurulum sonrası masaüstü kısayolu otomatik oluşur • Uygulama içi otomatik &amp; zorunlu güncelleme desteklidir.</sub>
 
 </div>
 
 ---
 
-## 📸 Uygulama Ekran Görüntüleri
+## ✨ Arayüz Vitrini (v3.1.0)
 
 <div align="center">
 
-### Ana Sayfa — Kaldığın Yerden Devam Et Vitrini, Akıllı Kategori Şeridi & Anlık Kullanıcı Sayacı
-<img src="assets/screenshot-home.png" alt="İnatTV Desktop Ana Sayfa" width="100%" />
+### Ana Sayfa — Obsidian Glass, iOS Cam Alt Dock & Çift Kaynak Geçişi
+<img src="assets/screenshot-home.png" alt="PusulaStream v3.1.0 Ana Sayfa" width="100%" />
 
 <br /><br />
 
 <table>
   <tr>
     <td align="center" width="50%">
-      <strong>Profesyonel 5 Sekmeli Ayarlar & Tema Renkleri</strong><br /><br />
-      <img src="assets/screenshot-settings.png" alt="İnatTV Desktop Ayarlar" width="100%" />
+      <strong>🎨 4 Atmosfer Teması &amp; Windows 11 Saydamlık</strong><br /><br />
+      <img src="assets/screenshot-settings.png" alt="PusulaStream Tema ve Saydamlık Ayarları" width="100%" />
     </td>
     <td align="center" width="50%">
-      <strong>Ekip, Sürüm Bilgisi & Tanılama</strong><br /><br />
-      <img src="assets/screenshot-about.png" alt="İnatTV Desktop Hakkında" width="100%" />
+      <strong>❄️ Midnight Frost Atmosferi</strong><br /><br />
+      <img src="assets/screenshot-frost.png" alt="PusulaStream Midnight Frost Teması" width="100%" />
     </td>
   </tr>
 </table>
 
 <br />
 
-<details>
-  <summary><strong>🎬 Sinematik Açılış Ekranı (Splash Screen) Önizlemesi</strong></summary>
+<details open>
+  <summary><strong>🧭 Karesiz Dairesel Animasyonlu Açılış Ekranı (Splash)</strong></summary>
   <br />
-  <img src="assets/screenshot-splash.png" alt="İnatTV Desktop Açılış Ekranı" width="420" />
+  <img src="assets/screenshot-splash.png" alt="PusulaStream Dairesel Animasyonlu Açılış Ekranı" width="320" />
 </details>
 
 </div>
 
 ---
 
-## ✨ Öne Çıkan Özellikler
+## 🚀 Öne Çıkan Özellikler
 
-### 🎨 Arayüz & Kişiselleştirme
-| Özellik | Açıklama |
-| :--- | :--- |
-| **Otomatik Açılır-Kapanır Yan Menü** | İnce ikon şeridi olarak yer açar; fare üzerine gelince içeriği kaydırarak akıcı açılır ve istenirse sabitlenebilir. |
-| **Tema Uyumlu Dinamik Logo & 5 Renk** | **Kırmızı Sinema**, **Altın**, **Mavi**, **Mor** ve **Zümrüt** temaları; uygulama ve açılış logosu seçilen renkle otomatik uyum sağlar. |
-| **Kaldığın Yerden Devam Et Vitrini** | Ana Sayfa üstünde bulanık cam efektli vitrin kartıyla son izlediğin içeriklere tek tıkla geri dön. |
-| **Global Çapraz Arama (`Ctrl+K`)** | Sadece açık kategoride değil, tüm yüklenmiş kanallar, diziler ve filmler arasında tek kutudan anında ara. |
-| **Anlık Aktif Kullanıcı Sayacı** | Başlık çubuğunda gerçek zamanlı çevrimiçi kullanıcı sayısını gör. |
-
-### 🎬 Sinema Oynatıcı & Akıllı Kontroller
-| Özellik | Açıklama |
-| :--- | :--- |
-| **Yüzen Cam Kontrol Çubuğu (OSD)** | Canlı yayınlar için yanıp sönen **CANLI** göstergesi, film ve dizilerde **-10 sn / +10 sn** sarma ve ses/kalite seçimi. |
-| **Kaldığın Saniyeyi Hatırlama** | Film ve dizilerde kapattığın saniyeyi otomatik kaydeder; tekrar açtığında tam kaldığın yerden başlatır. |
-| **Mini Oynatıcı Modu (`P`)** | Tek tuşla ekran köşesinde sürüklenebilir, her zaman üstte kompakt mini izleme penceresine geçer. |
-| **Otomatik Yayın Kurtarma** | Donma veya bağlantı kopmasında siyah ekranda bekletmeden 3 aşamalı otomatik akış yenileme uygular. |
-| **Entegre Web Oynatıcı & Harici Oynatıcı** | Dahili tarayıcı görünümü veya **VLC / MPV** ile tek tıkla harici oynatma desteği. |
-
-### 💻 Masaüstü, Windows & Dokunmatik Ekran Deneyimi
-| Özellik | Açıklama |
-| :--- | :--- |
-| **Sinematik Açılış Ekranı** | Parlayan logo ve aşamalı yükleme çubuğuyla yumuşak açılış ve ana pencereye pürüzsüz geçiş. |
-| **Sistem Tepsisi & Başlangıçta Çalıştırma** | Saat yanına küçültme, tepsiden son yayını açma ve Windows açılışında sessiz başlatma seçenekleri. |
-| **Görev Çubuğu & Medya Tuşları** | Klavyedeki fiziksel medya tuşları, Windows medya oturumu ve görev çubuğu önizlemesinde Oynat / Sessiz / Kapat butonları. |
-| **Dokunmatik PC Desteği** | Sol üst **Menü (`☰`)** düğmesi, kenardan kaydırarak menü açma, büyütülmüş dokunma butonları ve videoda çift dokunuşla **±10 sn** sarma. |
-| **Otomatik Güncelleme (SHA-256)** | Yeni sürümleri canlı indirme hızı, kalan süre çubuğu ve SHA-256 doğrulaması ile otomatik indirip kurar. |
-
----
-
-## ⌨️ Klavye Kısayolları & Dokunmatik Hareketler
-
-| Tuş / Hareket | İşlev |
-| :--- | :--- |
-| `Ctrl + K` | Tüm listelerde hızlı arama |
-| `Boşluk` | Oynat / Duraklat |
-| `←` / `→` *(veya videoda sol/sağ çift dokunma)* | **10 saniye geri / ileri sar** |
-| `F` | Tam Ekran aç / kapat |
-| `M` | Sesi kapat / aç |
-| `P` | **Mini Oynatıcı** moduna geç / çık |
-| `Z` | Hızlı kanal listesi çekmecesi |
-| `↑` / `↓` | Önceki / Sonraki kanala geç |
-| `Esc` | Oynatıcıdan çık |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧩 iOS Cam Alt Dock &amp; Smart Kaydırma</h3>
+      <ul>
+        <li>Büyütülmüş renkli squircle simgelerle modern yüzen alt dock navigasyonu</li>
+        <li>Sayfa kaydırılırken otomatik gizlenir, durduğunda veya alt kenara gelince geri açılır</li>
+        <li>Arama simgesine fare ile gelindiğinde genişleyen akıllı üst çubuk &amp; canlı tarih-saat</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🪟 4 Atmosfer Teması &amp; Win11 Saydamlık</h3>
+      <ul>
+        <li><strong>Obsidian Glass</strong>, <strong>Midnight Frost</strong>, <strong>Pure AMOLED</strong> ve <strong>Carbon Gold</strong></li>
+        <li>Windows 11 masaüstü duvar kağıdını yansıtan canlı <strong>Acrylic</strong> &amp; <strong>Mica</strong> cam modu</li>
+        <li>Pure AMOLED modu ile sıfır ağır efekt ve minimum RAM/GPU tüketimi</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📡 Çift Kaynak (İnatTV + RecTV) &amp; Hızlı Arama</h3>
+      <ul>
+        <li>Üst çubuktan tek tıkla <strong>İnatTV ↔ RecTV</strong> geçişi veya <strong>Birleşik Mod</strong></li>
+        <li>Türkçe karakter uyumlu anlık çoklu arama, tür/kaynak filtreleri ve kilitli kanal gizleme</li>
+        <li>Çalışmayan veya kilitli akışlarda çalışan alternatifi tek tıkla bulma</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📺 Yeni Nesil Mini Oynatıcı &amp; Akış Motoru</h3>
+      <ul>
+        <li><strong>Uygulama İçi Mini Oynatıcı:</strong> Yayın izlerken Ana Sayfa'da gezinebilme, 4 köşeden boyutlandırma ve taşıma</li>
+        <li><strong>Masaüstü Modu:</strong> Pencereyi küçülttüğünde PusulaStream'in her zaman üstte kalan kendi mini penceresine kesintisiz geçiş</li>
+        <li>Canlı yayınlarda <strong>Canlı Uç / DVR</strong> seçimi, <strong>Canlıya Dön</strong> düğmesi ve otomatik yeniden bağlanma</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 🧰 Teknoloji Altyapısı
+## 🎨 4 Atmosfer Teması
 
-<div align="center">
-
-![Electron](https://img.shields.io/badge/Electron-35-47848F?style=flat-square&logo=electron&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-32%20%26%2064--bit-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-ES2023-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HLS.js](https://img.shields.io/badge/HLS.js-Adaptive%20Streaming-e50914?style=flat-square)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-Glassmorphism-1572B6?style=flat-square&logo=css3&logoColor=white)
-![NSIS](https://img.shields.io/badge/Windows%20Installer-NSIS%20Universal-0078D4?style=flat-square&logo=windows&logoColor=white)
-
-</div>
+| Tema | Karakteristik Görünüm | Performans &amp; Cam Desteği |
+| :--- | :--- | :--- |
+| **Obsidian Glass** *(Varsayılan)* | Koyu yarı saydam cam yüzey + Türk kırmızısı vurgu | Acrylic / Mica uyumlu |
+| **Midnight Frost** | Derin lacivert-antrasit yüzey + buz mavisi cam parlaklığı | Acrylic / Mica uyumlu |
+| **Pure AMOLED** | Saf `#000000` zemin, sıfır bulanıklık efekti | En düşük RAM &amp; GPU kullanımı |
+| **Carbon Gold** | Mat koyu karbon yüzey + sıcak sinema altını vurgusu | Acrylic / Mica uyumlu |
 
 ---
 
-## 🖥️ Sistem Gereksinimleri & Kurulum
+## ⌨️ Klavye Kısayolları
 
-- **İşletim Sistemi:** Windows 10 (LTSC / Home / Pro dahil) ve Windows 11
-- **Mimari:** Tek kurulum paketi hem **64-bit (`x64`)** hem **32-bit (`x86`)** sistemleri otomatik tanır
-- **Kurulum:**
-  1. [Releases sayfasından](https://github.com/fatihyazilim01-commits/inatbox-desktop-releases/releases/latest) güncel `InatboxDesktop-Setup-x.x.x.exe` dosyasını indirin.
-  2. Kurulum sihirbazını çalıştırın — masaüstü ve Başlat Menüsü kısayolu otomatik eklenir.
-  3. Uygulama içi **Ayarlar → Güncellemeler** bölümünden sonraki tüm sürümleri tek tıkla alabilirsiniz.
-
----
-
-## ❓ Sık Sorulan Sorular
-
-<details>
-  <summary><strong>Windows "Bilinmeyen Yayıncı / SmartScreen" uyarısı çıkarsa ne yapmalıyım?</strong></summary>
-  <p>Kurulum dosyası henüz ticari EV kod imzası taşımadığı için Windows SmartScreen ilk açılışta uyarı gösterebilir. <em>"Ek bilgi" → "Yine de çalıştır"</em> adımıyla kurulumu başlatabilirsiniz. İsterseniz her sürüm sayfasındaki <code>SHA256SUMS.txt</code> dosyası üzerinden dosya bütünlüğünü doğrulayabilirsiniz.</p>
-</details>
-
-<details>
-  <summary><strong>Eski bilgisayarda video siyah görünürse veya takılırsa ne yapmalıyım?</strong></summary>
-  <p><strong>Ayarlar → Oynatıcı &amp; Kısayollar</strong> sekmesinden <em>Donanım hızlandırma</em> seçeneğini kapatıp uygulamayı yeniden başlatabilirsiniz.</p>
-</details>
-
-<details>
-  <summary><strong>Güncellemeler nasıl yükleniyor?</strong></summary>
-  <p>Yeni sürüm yayınlandığında uygulama açılışta otomatik bildirir. <em>Şimdi Güncelle</em> butonuna bastığınızda dosya arka planda indirilir, SHA-256 doğrulaması yapılır ve kurulum sessizce tamamlanıp uygulama yeniden açılır.</p>
-</details>
+| Kısayol | İşlev |
+| :---: | :--- |
+| `Ctrl + K` | Akıllı arama çubuğunu açar ve odaklar |
+| `P` | Mini Oynatıcıyı açar / normal boyuta büyütür |
+| `F` / `Esc` | Tam ekranı aç-kapat / Oynatıcıyı kapat |
+| `Boşluk` / `M` | Oynat-Duraklat / Sesi Kapat-Aç |
+| `←` / `→` | VOD yayınlarda 10 saniye geri / ileri sar |
+| `Z` | Oynatıcı içinde hızlı kanal listesini (Zapper) açar |
+| `↑` / `↓` | Kanal listesinde önceki / sonraki kanala geçer |
 
 ---
 
-## 👥 Yapımcı & Ekip
+## 📦 Hızlı Kurulum &amp; Bütünlük Doğrulama
 
-| İsim | Görev |
-| :--- | :--- |
-| **Fatih Software 01** | **YAPIMCI** — Geliştirme & Mimari |
-| **Çınar Keleş** | **EKİP VE DESTEK** — Katkı & Geri Bildirim |
+1. En güncel kurulum paketini indirin: [**PusulaStream-Setup-3.1.0.exe**](https://github.com/fatihyazilim01-commits/inatbox-desktop-releases/releases/download/v3.1.0/PusulaStream-Setup-3.1.0.exe)
+2. Kurulum sihirbazını çalıştırın — önceki sürümden yükselttiğinizde tüm ayarlarınız, favorileriniz ve izleme geçmişiniz korunur; varsa eski legacy kalıntılar otomatik temizlenir.
+3. İsteğe bağlı olarak indirilen dosyanın SHA-256 özetini PowerShell ile doğrulayabilirsiniz:
+
+```powershell
+Get-FileHash .\PusulaStream-Setup-3.1.0.exe -Algorithm SHA256
+# Beklenen: 425539080695ea8f4dd2c45274631eb740168becf633d2227bcf7eb94cad547a
+```
+
+> **Sistem Gereksinimleri:** Windows 10 veya Windows 11 (32-bit `ia32` / 64-bit `x64`) • Windows 11 Acrylic/Mica saydamlık desteği dahildir.
+
+---
+
+## 📝 Sürüm Geçmişi
+
+> Eski sürümlerin değişiklik notları ve SHA-256 özetleri arşiv olarak korunmaktadır; kurulum dosyası yalnızca en güncel kararlı sürüm (`v3.1.0`) için sunulur.
+
+- **v3.1.0** — Yeni nesil iOS cam alt dock, 4 atmosfer teması, Windows 11 gerçek saydamlık, yeni dairesel logo &amp; animasyonlu splash, akıllı hover arama, boyutlandırılabilir uygulama içi &amp; masaüstü mini oynatıcı
+- **v3.0.0** — **PusulaStream** kimliğine geçiş, dairesel açılış ekranı ve ilk kurulum deneyimi
+- **v2.2.7** — Genel hata düzeltmeleri, arama iyileştirmeleri ve kararlılık güncellemeleri
+- **v2.2.6** — Zorunlu güncelleme kilidi &amp; arka plan sürüm denetimi
+- **v2.2.1 – v2.2.5** — Çift kaynaklı arama (İnatTV + RecTV), akıllı alternatif yayın bulucu, taşınabilir mini oynatıcı ve Canlı Uç / DVR modu
 
 <div align="center">
   <br />
-  <sub>© 2026 InatboxDesktop • Resmi Dağıtım & Sürüm Merkezi</sub>
+  <a href="https://github.com/fatihyazilim01-commits/inatbox-desktop-releases/releases/latest"><strong>Tüm Sürümler ve Resmi İndirme Sayfası →</strong></a>
 </div>
